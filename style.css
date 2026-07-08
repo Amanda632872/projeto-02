@@ -1,0 +1,89 @@
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+    font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+}
+
+body {
+    background-color: #eef2f3;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    min-height: 100vh;
+    padding: 20px;
+}
+
+.game-container {
+    background-color: #1b4332; /* Tom verde escuro floresta */
+    color: #ffffff;
+    max-width: 800px;
+    width: 100%;
+    border-radius: 12px;
+    padding: 30px;
+    box-shadow: 0 8px 24px rgba(0, 0, 0, 0.2);
+    text-align: center;
+}
+
+.scenario-box {
+    background: linear-gradient(to bottom, #2d6a4f, #40916c);
+    height: 200px;
+    border-radius: 8px;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    margin-bottom: 25px;
+    border: 2px solid #52b788;
+}
+
+.scenery-placeholder {
+    font-size: 4rem;
+}
+
+.story-box {
+    margin-bottom: 30px;
+    font-size: 1.2rem;
+    line-height: 1.6;
+    min-height: 80px;
+}
+
+.choices-box {
+    display: flex;
+    justify-content: center;
+    gap: 15px;
+    flex-wrap: wrap;
+}
+
+button {
+    background-color: #52b788;
+    color: #1b4332;
+    border: none;
+    padding: 12px 24px;
+    font-size: 1rem;
+    font-weight: bold;
+    border-radius: 6px;
+    cursor: pointer;
+    transition: all 0.2s ease;
+}
+
+button:hover {
+    background-color: #74c69d;
+    transform: translateY(-2px);
+}
+
+/* Estilo especial para destacar o botão do final secreto */
+button.secret-btn {
+    background-color: #ffb703;
+    color: #023047;
+    animation: pulse 1.5s infinite;
+}
+
+button.secret-btn:hover {
+    background-color: #fb8500;
+}
+
+@keyframes pulse {
+    0% { transform: scale(1); }
+    50% { transform: scale(1.05); }
+    100% { transform: scale(1); }
+}
